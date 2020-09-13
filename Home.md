@@ -1,8 +1,9 @@
 # Welcome to the Adjusting-Base wiki!
 Here we found all things of the mod Adjusting-Base.
-## Blocks
-
 ## Items
+[Ruby](https://github.com/FelipeAlafy/Adjusting-Base/wiki/Ruby)
+
+## Blocks
 
 ## Tools
 
