@@ -1,0 +1,1 @@
+Item ruby used to craft ruby items. Like Pickaxe, Axe, Shovel, Hoe, Sword And Armor.
