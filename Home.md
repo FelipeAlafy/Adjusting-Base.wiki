@@ -6,6 +6,7 @@ Here we found all things of the mod Adjusting-Base.
 ## Blocks
 
 ## Tools
+[Ruby Pickaxe](https://github.com/FelipeAlafy/Adjusting-Base/wiki/Ruby-Pickaxe)
 
 ## Armors
 
