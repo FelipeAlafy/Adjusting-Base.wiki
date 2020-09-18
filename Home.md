@@ -7,7 +7,7 @@ Here we found all things of the mod Adjusting-Base.
 
 [Sieve](https://github.com/FelipeAlafy/Adjusting-Base/wiki/Sieve)
 
-[Silicon]()
+[Silicon](https://github.com/FelipeAlafy/Adjusting-Base/wiki/Silicon)
 
 ## Blocks
 
