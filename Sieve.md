@@ -9,5 +9,5 @@ To craft sieve use 2 stick and a string on crafting table. On middle slots.
 ![Sieve Item](https://github.com/FelipeAlafy/Adjusting-Base/blob/1.16.X/src/main/resources/assets/adjustingbase/textures/items/sieve.png?raw=true)
 
 ## Use's:
-Used with sand on crafting table. Result silicon.
+Used with sand on crafting table. Result [silicon](https://github.com/FelipeAlafy/Adjusting-Base/wiki/Silicon).
 
