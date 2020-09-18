@@ -2,6 +2,7 @@
 Here we found all things of the mod Adjusting-Base.
 ## Items
 [Ruby](https://github.com/FelipeAlafy/Adjusting-Base/wiki/Ruby)
+[Bailey](https://github.com/FelipeAlafy/Adjusting-Base/wiki/Bailey)
 
 ## Blocks
 
