@@ -2,26 +2,28 @@
 Here we found all things of the mod Adjusting-Base.
 ## Items
 ![](https://github.com/FelipeAlafy/Adjusting-Base/blob/1.16.X/src/main/resources/assets/adjustingbase/textures/items/ruby.png)
-[Ruby](https://github.com/FelipeAlafy/Adjusting-Base/wiki/Ruby)
+[Ruby](https://github.com/FelipeAlafy/Adjusting-Base/wiki/Ruby).
 
 ![](https://github.com/FelipeAlafy/Adjusting-Base/blob/1.16.X/src/main/resources/assets/adjustingbase/textures/items/bailey.png)
-[Bailey](https://github.com/FelipeAlafy/Adjusting-Base/wiki/Bailey)
+[Bailey](https://github.com/FelipeAlafy/Adjusting-Base/wiki/Bailey).
 
 ![](https://github.com/FelipeAlafy/Adjusting-Base/blob/1.16.X/src/main/resources/assets/adjustingbase/textures/items/sieve.png)
-[Sieve](https://github.com/FelipeAlafy/Adjusting-Base/wiki/Sieve)
+[Sieve](https://github.com/FelipeAlafy/Adjusting-Base/wiki/Sieve).
 
 ![](https://github.com/FelipeAlafy/Adjusting-Base/blob/1.16.X/src/main/resources/assets/adjustingbase/textures/items/silicon.png)
-[Silicon](https://github.com/FelipeAlafy/Adjusting-Base/wiki/Silicon)
+[Silicon](https://github.com/FelipeAlafy/Adjusting-Base/wiki/Silicon).
 
 ![](https://github.com/FelipeAlafy/Adjusting-Base/blob/1.16.X/src/main/resources/assets/adjustingbase/textures/items/tempered_glass_raw.png)
-[Tempered Glass Raw](https://github.com/FelipeAlafy/Adjusting-Base/wiki/Tempered-Glass-Raw)
+[Tempered Glass Raw](https://github.com/FelipeAlafy/Adjusting-Base/wiki/Tempered-Glass-Raw).
 
 ![](https://github.com/FelipeAlafy/Adjusting-Base/blob/1.16.X/src/main/resources/assets/adjustingbase/textures/items/tempered_glass.png)
-[Tempered Glass](https://github.com/FelipeAlafy/Adjusting-Base/wiki/Tempered-Glass)
+[Tempered Glass](https://github.com/FelipeAlafy/Adjusting-Base/wiki/Tempered-Glass).
 
+![](https://github.com/FelipeAlafy/Adjusting-Base/blob/1.16.X/src/main/resources/assets/adjustingbase/textures/items/machine_frame.png)
+[Machine Frame](https://github.com/FelipeAlafy/Adjusting-Base/wiki/Machine-Frame).
 
 ![](https://github.com/FelipeAlafy/Adjusting-Base/blob/1.16.X/src/main/resources/assets/adjustingbase/textures/items/chup_chup.png)
-[Chup Chup]()
+[Chup Chup]().
 
 ## Blocks
 
