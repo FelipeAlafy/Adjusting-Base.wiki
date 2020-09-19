@@ -16,9 +16,6 @@ Here we found all things of the mod Adjusting-Base.
 ![](https://github.com/FelipeAlafy/Adjusting-Base/blob/1.16.X/src/main/resources/assets/adjustingbase/textures/items/tempered_glass_raw.png)
 [Tempered Glass Raw](https://github.com/FelipeAlafy/Adjusting-Base/wiki/Tempered-Glass-Raw).
 
-![](https://github.com/FelipeAlafy/Adjusting-Base/blob/1.16.X/src/main/resources/assets/adjustingbase/textures/items/tempered_glass.png)
-[Tempered Glass](https://github.com/FelipeAlafy/Adjusting-Base/wiki/Tempered-Glass).
-
 ![](https://github.com/FelipeAlafy/Adjusting-Base/blob/1.16.X/src/main/resources/assets/adjustingbase/textures/items/machine_frame.png)
 [Machine Frame](https://github.com/FelipeAlafy/Adjusting-Base/wiki/Machine-Frame).
 
@@ -26,6 +23,8 @@ Here we found all things of the mod Adjusting-Base.
 [Chup Chup]().
 
 ## Blocks
+![](https://github.com/FelipeAlafy/Adjusting-Base/blob/1.16.X/src/main/resources/assets/adjustingbase/textures/items/tempered_glass.png)
+[Tempered Glass](https://github.com/FelipeAlafy/Adjusting-Base/wiki/Tempered-Glass).
 
 ## Tools
 ![](https://github.com/FelipeAlafy/Adjusting-Base/blob/1.16.X/src/main/resources/assets/adjustingbase/textures/items/ruby_pickaxe.png)
