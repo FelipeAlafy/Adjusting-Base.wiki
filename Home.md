@@ -17,7 +17,7 @@ Here we found all things of the mod Adjusting-Base.
 [Tempered Glass Raw](https://github.com/FelipeAlafy/Adjusting-Base/wiki/Tempered-Glass-Raw)
 
 ![](https://github.com/FelipeAlafy/Adjusting-Base/blob/1.16.X/src/main/resources/assets/adjustingbase/textures/items/tempered_glass.png)
-[](https://github.com/FelipeAlafy/Adjusting-Base/wiki/Tempered-Glass)
+[Tempered Glass](https://github.com/FelipeAlafy/Adjusting-Base/wiki/Tempered-Glass)
 
 
 ![](https://github.com/FelipeAlafy/Adjusting-Base/blob/1.16.X/src/main/resources/assets/adjustingbase/textures/items/chup_chup.png)
