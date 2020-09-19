@@ -4,10 +4,9 @@ Ruby Pickaxe stay in the middle iron Pickaxe and Diamond Pickaxe
 ## Config
 Durability: 880
 Mining-level: Diamond
-Enchantability: 23
+Enchantability: 12
 
-## Screenshot
-
+## Texture
 
 
 ## Commands
