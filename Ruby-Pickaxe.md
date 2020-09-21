@@ -1,15 +1,14 @@
-# Overview Ruby Pickaxe
+# Overview Ruby Pickaxe:
 Ruby Pickaxe stay in the middle iron Pickaxe and Diamond Pickaxe
 
-## Config
+## Proprieties:
 Durability: 880
 Mining-level: Diamond
 Enchantability: 12
 
-## Texture
+## Texture:
+![](https://github.com/FelipeAlafy/Adjusting-Base/blob/Dusts/src/main/resources/assets/adjustingbase/textures/items/ruby_pickaxe.png)
 
-
-## Commands
-/give @p adjustingbase:ruby_pickaxe
-
+## Crafting:
+![Ruby Pickaxe Craft](https://i.imgur.com/R8APzaA.png)
 
