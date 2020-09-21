@@ -1,5 +1,5 @@
 # Ruby Ore:
-An ore to make tools, armor and Ruby gem.
+An ore to make tools, armor and [Ruby gem](https://github.com/FelipeAlafy/Adjusting-Base/wiki/Ruby).
 
 ## World Gen:
 this ore is coming from
