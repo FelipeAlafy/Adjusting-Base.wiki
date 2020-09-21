@@ -30,6 +30,9 @@ Here we found all things of the mod Adjusting-Base.
 ![](https://github.com/FelipeAlafy/Adjusting-Base/blob/1.16.X/src/main/resources/assets/adjustingbase/textures/items/ruby_pickaxe.png)
 [Ruby Pickaxe](https://github.com/FelipeAlafy/Adjusting-Base/wiki/Ruby-Pickaxe)
 
+![](https://github.com/FelipeAlafy/Adjusting-Base/blob/1.16.X/src/main/resources/assets/adjustingbase/textures/items/ruby_axe.png)
+[Ruby Axe](https://github.com/FelipeAlafy/Adjusting-Base/wiki/Ruby-Axe)
+
 ## Armors
 
 ## Commands
