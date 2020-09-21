@@ -1,4 +1,4 @@
-# Tin Ingot:
+# Tin Ore:
 An ore to make tools, armor and alloys.
 
 ## World Gen:
