@@ -41,7 +41,10 @@ Here we found all things of the mod Adjusting-Base.
 ## Gen
 
 ![Tin Ore](https://github.com/FelipeAlafy/Adjusting-Base/blob/Dusts/src/main/resources/assets/adjustingbase/textures/blocks/tin_ore.png)
-[Tin Ore](https://github.com/FelipeAlafy/Adjusting-Base/wiki/Tin-Ingot)
+[Tin Ore](https://github.com/FelipeAlafy/Adjusting-Base/wiki/Tin-Ore)
+
+![Copper Ore](https://github.com/FelipeAlafy/Adjusting-Base/blob/Dusts/src/main/resources/assets/adjustingbase/textures/blocks/copper_ore.png)
+[Copper Ore](https://github.com/FelipeAlafy/Adjusting-Base/wiki/Copper-Ore)
 
 ## Another things
 
