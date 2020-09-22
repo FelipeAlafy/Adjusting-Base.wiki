@@ -11,9 +11,6 @@ Copper Ore,
 Tin Ore
 Ruby Ore.
 
-## Texture:
-![Bailey Item](https://github.com/FelipeAlafy/Adjusting-Base/blob/1.16.X/src/main/resources/assets/adjustingbase/textures/items/bailey.png?raw=true)
-
 ## Craft:
 ![](https://i.imgur.com/RjRtLnC.png)
 
