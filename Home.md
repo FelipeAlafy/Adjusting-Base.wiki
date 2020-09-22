@@ -46,6 +46,8 @@ Here we found all things of the mod Adjusting-Base.
 [Ruby Hoe](https://github.com/FelipeAlafy/Adjusting-Base/wiki/Ruby-Hoe)
 
 ## Armors
+![](https://github.com/FelipeAlafy/Adjusting-Base/blob/1.16.X/src/main/resources/assets/adjustingbase/textures/items/ruby_chestplate.png)
+[Ruby Armor](https://github.com/FelipeAlafy/Adjusting-Base/wiki/Ruby-Armor)
 
 ## Commands
 
