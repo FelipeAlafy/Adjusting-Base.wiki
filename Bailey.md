@@ -14,5 +14,9 @@ Ruby Ore.
 ## Texture:
 ![Bailey Item](https://github.com/FelipeAlafy/Adjusting-Base/blob/1.16.X/src/main/resources/assets/adjustingbase/textures/items/bailey.png?raw=true)
 
+## Craft:
+![](https://i.imgur.com/RjRtLnC.png)
+
 ## How to use:
-use bailey and supported ore into crafting table. And result in dust. 
+use bailey and supported ore into crafting table. And result in ![](https://github.com/FelipeAlafy/Adjusting-Base/raw/Dusts/src/main/resources/assets/adjustingbase/textures/dusts/tin_dust.png)
+[dusts](https://github.com/FelipeAlafy/Adjusting-Base/wiki/Dusts). 
