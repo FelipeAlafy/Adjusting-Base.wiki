@@ -33,27 +33,27 @@ Here we found all things of the mod Adjusting-Base.
 [Tempered Glass](https://github.com/FelipeAlafy/Adjusting-Base/wiki/Tempered-Glass).
 
 ![](https://github.com/FelipeAlafy/Adjusting-Base/blob/1.16.X/src/main/resources/assets/adjustingbase/textures/blocks/ruby_block.png)
-[Ruby Block](https://github.com/FelipeAlafy/Adjusting-Base/wiki/Ruby-Block)
+[Ruby Block](https://github.com/FelipeAlafy/Adjusting-Base/wiki/Ruby-Block).
 
 ## Tools
 ![](https://github.com/FelipeAlafy/Adjusting-Base/blob/1.16.X/src/main/resources/assets/adjustingbase/textures/items/ruby_pickaxe.png)
-[Ruby Pickaxe](https://github.com/FelipeAlafy/Adjusting-Base/wiki/Ruby-Pickaxe)
+[Ruby Pickaxe](https://github.com/FelipeAlafy/Adjusting-Base/wiki/Ruby-Pickaxe).
 
 ![](https://github.com/FelipeAlafy/Adjusting-Base/blob/1.16.X/src/main/resources/assets/adjustingbase/textures/items/ruby_axe.png)
-[Ruby Axe](https://github.com/FelipeAlafy/Adjusting-Base/wiki/Ruby-Axe)
+[Ruby Axe](https://github.com/FelipeAlafy/Adjusting-Base/wiki/Ruby-Axe).
 
 ![](https://github.com/FelipeAlafy/Adjusting-Base/blob/1.16.X/src/main/resources/assets/adjustingbase/textures/items/ruby_sword.png)
-[Ruby Sword](https://github.com/FelipeAlafy/Adjusting-Base/wiki/Ruby-Sword)
+[Ruby Sword](https://github.com/FelipeAlafy/Adjusting-Base/wiki/Ruby-Sword).
 
 ![](https://github.com/FelipeAlafy/Adjusting-Base/blob/Dusts/src/main/resources/assets/adjustingbase/textures/items/ruby_shovel.png)
-[Ruby Shovel](https://github.com/FelipeAlafy/Adjusting-Base/wiki/Ruby-Shovel)
+[Ruby Shovel](https://github.com/FelipeAlafy/Adjusting-Base/wiki/Ruby-Shovel).
 
 ![](https://github.com/FelipeAlafy/Adjusting-Base/blob/Dusts/src/main/resources/assets/adjustingbase/textures/items/ruby_hoe.png)
-[Ruby Hoe](https://github.com/FelipeAlafy/Adjusting-Base/wiki/Ruby-Hoe)
+[Ruby Hoe](https://github.com/FelipeAlafy/Adjusting-Base/wiki/Ruby-Hoe).
 
 ## Armors
 ![](https://github.com/FelipeAlafy/Adjusting-Base/blob/1.16.X/src/main/resources/assets/adjustingbase/textures/items/ruby_chestplate.png)
-[Ruby Armor](https://github.com/FelipeAlafy/Adjusting-Base/wiki/Ruby-Armor)
+[Ruby Armor](https://github.com/FelipeAlafy/Adjusting-Base/wiki/Ruby-Armor).
 
 ## Commands
 
@@ -64,13 +64,13 @@ Here we found all things of the mod Adjusting-Base.
 ## Gen
 
 ![Tin Ore](https://github.com/FelipeAlafy/Adjusting-Base/blob/Dusts/src/main/resources/assets/adjustingbase/textures/blocks/tin_ore.png)
-[Tin Ore](https://github.com/FelipeAlafy/Adjusting-Base/wiki/Tin-Ore)
+[Tin Ore](https://github.com/FelipeAlafy/Adjusting-Base/wiki/Tin-Ore).
 
 ![Copper Ore](https://github.com/FelipeAlafy/Adjusting-Base/blob/Dusts/src/main/resources/assets/adjustingbase/textures/blocks/copper_ore.png)
-[Copper Ore](https://github.com/FelipeAlafy/Adjusting-Base/wiki/Copper-Ore)
+[Copper Ore](https://github.com/FelipeAlafy/Adjusting-Base/wiki/Copper-Ore).
 
 ![Ruby Ore](https://github.com/FelipeAlafy/Adjusting-Base/blob/Dusts/src/main/resources/assets/adjustingbase/textures/blocks/ruby_ore.png)
-[Ruby Ore](https://github.com/FelipeAlafy/Adjusting-Base/wiki/Ruby-Ore)
+[Ruby Ore](https://github.com/FelipeAlafy/Adjusting-Base/wiki/Ruby-Ore).
 
 ## Another things
 
@@ -79,4 +79,4 @@ Here we found all things of the mod Adjusting-Base.
 
 ## Project
 ### License: 
-License MIT - find more in the license file -> [HERE](https://github.com/FelipeAlafy/Adjusting-Base/blob/master/LICENSE)
+License MIT - find more in the license file -> [HERE](https://github.com/FelipeAlafy/Adjusting-Base/blob/master/LICENSE).
