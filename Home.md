@@ -26,6 +26,9 @@ Here we found all things of the mod Adjusting-Base.
 ![](https://github.com/FelipeAlafy/Adjusting-Base/blob/1.16.X/src/main/resources/assets/adjustingbase/textures/items/tempered_glass.png)
 [Tempered Glass](https://github.com/FelipeAlafy/Adjusting-Base/wiki/Tempered-Glass).
 
+![](https://github.com/FelipeAlafy/Adjusting-Base/blob/1.16.X/src/main/resources/assets/adjustingbase/textures/blocks/ruby_block.png)
+[Ruby Block](https://github.com/FelipeAlafy/Adjusting-Base/wiki/Ruby-Block)
+
 ## Tools
 ![](https://github.com/FelipeAlafy/Adjusting-Base/blob/1.16.X/src/main/resources/assets/adjustingbase/textures/items/ruby_pickaxe.png)
 [Ruby Pickaxe](https://github.com/FelipeAlafy/Adjusting-Base/wiki/Ruby-Pickaxe)
