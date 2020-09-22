@@ -1,10 +1,21 @@
-# Tin Ingot
-an ingot used to make bronze alloys, tools and armor.
+# Ingots and Alloys
+Ingots used to make armor, tools, machines
+and Alloys.
 
-## Textures:
-![Tin Ingot](https://github.com/FelipeAlafy/Adjusting-Base/blob/Dusts/src/main/resources/assets/adjustingbase/textures/items/tin_ingot.png)
+## Ingots:
+Tin:
+---
+![](https://i.imgur.com/T6XxaHo.png)
+![](https://i.imgur.com/E5rDPQp.png)
+
+Copper:
+---
+![](https://i.imgur.com/E4wn0at.png)
+![](https://i.imgur.com/0hdrJYj.png)
+
+## Alloys:
+Alloys in development.
 
 ## How to get:
-![Tin dust - Craft]()
-![Tin Dust to ingot- Craft]()
-![Tin Ore to ingot- Craft]
+See in [Dusts](https://github.com/FelipeAlafy/Adjusting-Base/wiki/Dusts),
+And [Ore gen](https://i.imgur.com/0hdrJYj.png).
