@@ -1,8 +1,6 @@
-# Silicon:
-Silicon is a single use item.
+# Ruby Block
+A ruby ​​block.
 
-## How to craft:
-![](https://i.imgur.com/1WXG1fm.png)
-
-## Use's:
-Used to craft [Tempered Glass Raw](https://github.com/FelipeAlafy/Adjusting-Base/wiki/Tempered-Glass-Raw).
+## Craft:
+![](https://i.imgur.com/kFMSuxo.png)
+It is also possible to deconstruct just placing the ruby ​​block on the crafting table will result in 9 rubies back.
