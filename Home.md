@@ -22,6 +22,9 @@ Here we found all things of the mod Adjusting-Base.
 ![](https://github.com/FelipeAlafy/Adjusting-Base/blob/1.16.X/src/main/resources/assets/adjustingbase/textures/items/chup_chup.png)
 [Chup Chup]().
 
+![](https://github.com/FelipeAlafy/Adjusting-Base/blob/Dusts/src/main/resources/assets/adjustingbase/textures/dusts/tin_dust.png)
+[Dusts](https://github.com/FelipeAlafy/Adjusting-Base/wiki/Dusts)
+
 ## Blocks
 ![](https://github.com/FelipeAlafy/Adjusting-Base/blob/1.16.X/src/main/resources/assets/adjustingbase/textures/items/tempered_glass.png)
 [Tempered Glass](https://github.com/FelipeAlafy/Adjusting-Base/wiki/Tempered-Glass).
