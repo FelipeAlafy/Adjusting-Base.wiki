@@ -33,6 +33,15 @@ Here we found all things of the mod Adjusting-Base.
 ![](https://github.com/FelipeAlafy/Adjusting-Base/blob/1.16.X/src/main/resources/assets/adjustingbase/textures/items/ruby_axe.png)
 [Ruby Axe](https://github.com/FelipeAlafy/Adjusting-Base/wiki/Ruby-Axe)
 
+![](https://github.com/FelipeAlafy/Adjusting-Base/blob/1.16.X/src/main/resources/assets/adjustingbase/textures/items/ruby_sword.png)
+[Ruby Sword](https://github.com/FelipeAlafy/Adjusting-Base/wiki/Ruby-Sword)
+
+![](https://github.com/FelipeAlafy/Adjusting-Base/blob/Dusts/src/main/resources/assets/adjustingbase/textures/items/ruby_shovel.png)
+[Ruby Shovel](https://github.com/FelipeAlafy/Adjusting-Base/wiki/Ruby-Shovel)
+
+![](https://github.com/FelipeAlafy/Adjusting-Base/blob/Dusts/src/main/resources/assets/adjustingbase/textures/items/ruby_hoe.png)
+[Ruby Hoe](https://github.com/FelipeAlafy/Adjusting-Base/wiki/Ruby-Hoe)
+
 ## Armors
 
 ## Commands
